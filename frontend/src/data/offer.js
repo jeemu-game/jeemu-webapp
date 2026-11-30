@@ -1,5 +1,12 @@
 // One place for the offer details shown on the page.
-export const EARLY_BIRD_PRICE = '$99';
+export const EARLY_BIRD_PRICE = '$59.99';   // the cheapest edition, early bird ("from $59.99")
+// The three editions on Kickstarter (early-bird price, full price)
+export const EDITIONS = {
+  smart: { name: 'Smart Blocks', price: '$59.99', full: '$69.99' },
+  premium: { name: 'Premium', price: '$159.99', full: '$169.99' },
+  founders: { name: 'Founders Edition', price: '$249.99', limit: 50 }
+};
+export const SHIP_DATE = '28 March';
 export const LAUNCH_DATE = '24 November';
 export const KICKSTARTER_URL = 'https://www.kickstarter.com/projects/jeemu/jeemu';
 // Stripe Payment Link for the $1 VIP spot. Stripe supports prefilled_email and client_reference_id on payment links.

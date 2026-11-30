@@ -1,12 +1,14 @@
-// Questions people ask. On the site they're written on index cards on the table, one per scroll step.
-import { EARLY_BIRD_PRICE, END_DATE } from './offer';
+// Questions people ask. On the site they're burnt into blocks on the table (the questions are in the renders: change
+// the answers freely, the questions only with a new render).
+import { EDITIONS, END_DATE, SHIP_DATE } from './offer';
 
+const { smart, premium, founders } = EDITIONS;
 export const FAQS = [
-  { q: 'What is Jeemu?', a: 'A tower game where every wooden block carries a hidden NFC chip. Pull a block, tap it on the base, and the screen shows the prompt for that block in the game you picked.' },
-  { q: 'Do I need my phone while playing?', a: 'No. You use the companion app to choose or edit a game and send it to the base. Once it is loaded, the base runs the game on its own. The app is still in development.' },
-  { q: 'Can I make my own games?', a: 'That is the plan. In the app you will be able to write your own prompts, start from presets, and share games with other players. This is still being built.' },
-  { q: 'When does it launch, and what does it cost?', a: `We're live on Kickstarter now, and fully funded. The campaign runs until ${END_DATE}. Early bird is ${EARLY_BIRD_PRICE} USD while the spots last.` },
+  { q: 'What is Jeemu?', a: 'A tower game with an NFC chip in every wooden block. Pull a block, tap it, and your question or dare pops up. Same blocks, endless games.' },
+  { q: 'Do I need my phone while playing?', a: `Not with ${premium.name}: the walnut base has its own 3.5" touch screen, so play is 100% phone-free. With ${smart.name}, your phone is the screen: tap a block on it in the Jeemu app.` },
+  { q: 'Can I make my own games?', a: 'Yes. Every edition works with the Jeemu app: make your own questions, rules and dares, then play them on your blocks. The base stores up to 50 games and plays them offline.' },
+  { q: 'When does it launch, and what does it cost?', a: `We're live on Kickstarter until ${END_DATE}, at early-bird prices: ${smart.name} ${smart.price} (the blocks; your phone is the screen), ${premium.name} ${premium.price} (adds the walnut base with its touch screen) and the ${founders.name} ${founders.price} (only ${founders.limit}, gold-engraved and numbered, with a velvet bag). Shipping starts ${SHIP_DATE}.` },
   { q: 'Do you ship worldwide?', a: 'Yes, we ship worldwide.' },
-  { q: 'What do early-bird backers get?', a: `The ${EARLY_BIRD_PRICE} early-bird price, while the spots last. VIP waitlist members ($1) also get a free premium Jeemu carry bag.` },
-  { q: 'What are the blocks like?', a: 'Standard-size wooden blocks, each branded with the Jeemu name. In the box: the Jeemu base, the NFC blocks, a charging cable and a sleeve with instructions.' }
+  { q: 'What do early-bird backers get?', a: `Up to $10 off: ${smart.price} instead of ${smart.full}, ${premium.price} instead of ${premium.full}. And every stretch goal we hit goes in every backer's box: a premium bag at 500 backers, Wild Cards at 1,000, LEDs in the base at 1,500.` },
+  { q: 'What are the blocks like?', a: '45 solid wooden blocks, 75 × 25 × 15 mm, laser-engraved, each with an NFC chip sealed inside. In the box: the Jeemu console, 45 NFC blocks, a 1 m braided USB-C cable and a quick start guide.' }
 ];

@@ -9,7 +9,7 @@ export default function KickstarterScreen({ active }) {
       <div className="ws-page">
         <div className="ls-bar"><span className="ls-tag">LIVE ON KICKSTARTER</span><span className="ls-mark">Jeemu</span></div>
         <p className="ws-big">{FUNDED}.</p>
-        <p className="ws-small">{leftText()}. Early bird {EARLY_BIRD_PRICE} USD while the spots last.</p>
+        <p className="ws-small">From {EARLY_BIRD_PRICE} early bird. {leftText()}.</p>
         <div className="ws-keys ws-keys-one">
           <a className="ws-key ws-key-go" href={KICKSTARTER_URL} target="_blank" rel="noopener noreferrer" tabIndex={active ? 0 : -1}
             onClick={() => track('cta_click', { where: 'end_screen_kickstarter' })}>Back us on Kickstarter</a>

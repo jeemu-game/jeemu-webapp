@@ -10,7 +10,7 @@ import FilmStage, { useFilm, filmReady, segInfo, frameFit } from './Film';
 import WaitlistScreen from '../waitlist/WaitlistScreen';
 import KickstarterScreen from '../waitlist/KickstarterScreen';
 import { useLive } from './useCountdown';
-import { SCREENS, CAPTIONS, POLAROIDS as POLAROIDS_V3, EXTRA_PHOTOS as EXTRA_V3, FINALE, STORY as STORY_V3, TEAM_PRINT } from './copy';
+import { SCREENS, CAPTIONS, POLAROIDS as POLAROIDS_V3, EXTRA_PHOTOS as EXTRA_V3, FINALE, FALLEN, STORY as STORY_V3, TEAM_PRINT } from './copy';
 import { POLAROIDS_V2, EXTRA_PHOTOS_V2, STORY_V2 } from './copyV2';
 import SEQ_INDEX from './seqIndex.json';
 import { TEAM_MEMBERS, JOURNEY_MILESTONES, WHY_WE_CARE } from '../../data/teamData';
@@ -604,6 +604,12 @@ export default function Tonight({ onCta }) {
             ) : <p>{st.body}</p>}
           </div>
         ))}
+        {FILM && (
+          <div className="tn-finale" style={{ opacity: arrived === 'fallen' ? 1 : 0 }}>
+            <h2>{FALLEN.title}</h2>
+            <p>{FALLEN.sub}</p>
+          </div>
+        )}
         <div className="tn-finale" style={{ opacity: FILM ? (arrived === 'late' ? 1 : 0) : inBeat('late') ? clamp(Math.min(p('late') / 0.15, (1 - p('late')) / 0.2)) : 0 }}>
           <h2>{FINALE.title}</h2>
           <p>{live ? FINALE.subLive : FINALE.sub}</p>
